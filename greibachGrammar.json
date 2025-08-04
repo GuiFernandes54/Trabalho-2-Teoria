@@ -1,0 +1,17 @@
+{
+  "startSymbol": "S0",
+  "productions": {
+    "S": [
+      "aAa",
+      "bBv"
+    ],
+    "A": [
+      "a",
+      "aA"
+    ],
+    "S0": [
+      "aAa",
+      "bBv"
+    ]
+  }
+}
